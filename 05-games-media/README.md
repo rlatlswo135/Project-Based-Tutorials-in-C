@@ -42,6 +42,8 @@
 
 원본: [README → Game Development](../README.md#game-development)
 
+**막히면 볼 것:** Game Programming Patterns의 Game Loop·State 장 · `man 3 ncurses`
+
 * [On Tetris and Reimplementation](https://brennan.io/2015/06/12/tetris-reimplementation/)
 
 > **원문 메모**
@@ -59,6 +61,8 @@
 ## 17 rogue
 
 원본: [README → Game Development](../README.md#game-development)
+
+**막히면 볼 것:** Game Programming Patterns · RogueBasin 위키 · ncurses 튜토리얼
 
 * [Coding a Rogue/Nethack RPG in C](https://www.youtube.com/playlist?list=PLkTXsX7igf8erbWGYT4iSAhpnJLJ0Nk5G) `video`
 
@@ -90,6 +94,8 @@
 
 원본: [README → Game Development](../README.md#game-development)
 
+**막히면 볼 것:** Lazy Foo' SDL2 튜토리얼 · SDL Wiki
+
 * [Writing 2D Games in C using SDL](https://www.youtube.com/watch?v=yFLa3ln16w0) `video`
 
 > **원문 메모**
@@ -103,6 +109,8 @@
 ## 32 tic-tac-toe-sdl
 
 원본: [README → Game Development](../README.md#game-development)
+
+**막히면 볼 것:** Lazy Foo' SDL2 튜토리얼(이벤트·렌더링 절)
 
 * [Tic-tac-toe Game in C with SDL](https://www.youtube.com/watch?v=gCVMkKgs3uQ) `video`
 
@@ -120,6 +128,8 @@
 ## 14 brickout
 
 원본: [README → Game Development](../README.md#game-development)
+
+**막히면 볼 것:** GTK·Cairo 공식 문서 · Game Programming Patterns의 Game Loop 장
 
 * [Brickout Clone](https://gtk.dashgl.com/?folder=Brickout)
 
@@ -141,6 +151,8 @@
 
 원본: [README → Game Development](../README.md#game-development)
 
+**막히면 볼 것:** GTK·Cairo 공식 문서 · 2D 벡터·회전 행렬 정리 한 편
+
 * [Astroids Clone](https://gtk.dashgl.com/?folder=Astroids)
 
 > **원문 메모**
@@ -159,6 +171,8 @@
 
 원본: [README → Game Development](../README.md#game-development)
 
+**막히면 볼 것:** GTK·Cairo 공식 문서 · Game Programming Patterns의 Object Pool 장
+
 * [Invaders Clone](https://gtk.dashgl.com/?folder=Invaders)
 
 > **원문 메모**
@@ -176,6 +190,8 @@
 ## 27 video-game-c
 
 원본: [README → Game Development](../README.md#game-development)
+
+**막히면 볼 것:** Lazy Foo' SDL2 튜토리얼 · SDL Wiki
 
 * [Learn Video Game Programming in C](https://www.youtube.com/playlist?list=PLT6WFYYZE6uLMcPGS3qfpYm7T_gViYMMt) `video`
 
@@ -200,6 +216,8 @@
 
 원본: [README → Game Development](../README.md#game-development)
 
+**막히면 볼 것:** Lazy Foo' SDL2 튜토리얼(타일맵·스프라이트 절) · Game Programming Patterns
+
 * [Let's Make: Dangerous Dave](https://www.youtube.com/playlist?list=PLSkJey49cOgTSj465v2KbLZ7LMn10bCF9) `video`
 
 > **원문 메모**
@@ -223,6 +241,8 @@
 
 원본: [README → Game Development](../README.md#game-development)
 
+**막히면 볼 것:** Lazy Foo' SDL2 튜토리얼 · 타일 충돌 처리 정리 한 편
+
 * [Creating a 2D platformer](https://www.parallelrealities.co.uk/tutorials/#ppp)
 
 > **원문 메모**
@@ -240,6 +260,8 @@
 ## 19 shoot-em-up
 
 원본: [README → Game Development](../README.md#game-development)
+
+**막히면 볼 것:** Lazy Foo' SDL2 튜토리얼 · Game Programming Patterns의 Object Pool 장
 
 * [Creating a 2D shoot 'em up](https://www.parallelrealities.co.uk/tutorials/#shooter)
 
@@ -265,6 +287,8 @@
 
 원본: [README → Game Development](../README.md#game-development)
 
+**막히면 볼 것:** Lazy Foo' SDL2 튜토리얼 · 2D 벡터 수학 정리 한 편
+
 * [Creating a 2D top-down shooter](https://www.parallelrealities.co.uk/tutorials/#bad)
 
 > **원문 메모**
@@ -282,6 +306,8 @@
 ## 30 isometric
 
 원본: [README → Game Development](../README.md#game-development)
+
+**막히면 볼 것:** 아이소메트릭 좌표 변환 정리 한 편 · Lazy Foo' SDL2 튜토리얼
 
 * [SDL 2 Isometric Game Tutorial](https://www.youtube.com/playlist?list=PL6Ikt4l3NbVjb7WR-eTgjOBMNCn7f3u7x) `video` `in-progress`
 
@@ -332,6 +358,8 @@
 
 원본: [README → Game Development](../README.md#game-development)
 
+**막히면 볼 것:** Gaffer On Games의 Integration Basics·Fix Your Timestep · 강체 충돌(SAT) 정리
+
 * Video Game Physics Tutorial
   * [Part I: An Introduction to Rigid Body Dynamics](https://www.toptal.com/game/video-game-physics-part-i-an-introduction-to-rigid-body-dynamics)
   * [Part II: Collision Detection for Solid Objects](https://www.toptal.com/game/video-game-physics-part-ii-collision-detection-for-solid-objects)
@@ -353,6 +381,8 @@
 ## 15 chess
 
 원본: [README → Game Development](../README.md#game-development)
+
+**막히면 볼 것:** Chess Programming Wiki(보드 표현·Move Generation·Alpha-Beta)
 
 * [Chess Engine In C](https://www.youtube.com/playlist?list=PLZ1QII7yudbc-Ky058TEaOstZHVbT-2hg) `video`
 
@@ -395,6 +425,8 @@
 
 원본: [README → Game Development](../README.md#game-development)
 
+**막히면 볼 것:** CS:APP 5장(성능)·6장(메모리 계층) · Win32/플랫폼 API 문서
+
 * [Handmade Hero](https://handmadehero.org/) `video` `in-progress`
 
 > **원문 메모**
@@ -432,6 +464,8 @@
 
 원본: [README → Uncategorized](../README.md#uncategorized)
 
+**막히면 볼 것:** SVG 1.1 명세의 Paths 절 · 베지어 곡선 정리 한 편
+
 * [Writing an SVG Library](http://www.codedrome.com/svg-library-in-c/)
 
 > **원문 메모**
@@ -449,6 +483,8 @@
 ## 71 ffmpeg-libav
 
 원본: [README → Uncategorized](../README.md#uncategorized)
+
+**막히면 볼 것:** FFmpeg 공식 `doc/examples` · 코덱·컨테이너 개념 정리
 
 * [Learn FFmpeg libav the Hard Way](https://github.com/leandromoreira/ffmpeg-libav-tutorial) `in-progress`
 
@@ -468,6 +504,8 @@
 ## 70 video-player
 
 원본: [README → Uncategorized](../README.md#uncategorized)
+
+**막히면 볼 것:** FFmpeg 공식 `doc/examples` · SDL2 오디오·텍스처 문서 · A/V 동기화 개념
 
 * [How to Write a Video Player in Less Than 1000 Lines](http://dranger.com/ffmpeg/ffmpeg.html)
 

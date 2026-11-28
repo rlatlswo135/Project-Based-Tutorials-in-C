@@ -30,6 +30,8 @@
 
 원본: [README → Operating Systems](../README.md#operating-systems)
 
+**막히면 볼 것:** 반효경 OS(KOCW) 프로세스 편 · CS:APP 8장 Exceptional Control Flow · OSTEP 5장 Process API
+
 * [Write a Shell in C](https://brennan.io/2015/01/16/write-a-shell-in-c/)
 
 ### Daily TODO
@@ -43,6 +45,8 @@
 ## 43 shell-workshop
 
 원본: [README → Operating Systems](../README.md#operating-systems)
+
+**막히면 볼 것:** CS:APP 8장 · OSTEP 5장 · `man 2 fork`, `man 2 execve`, `man 2 waitpid`
 
 * [Let's build a shell!](https://github.com/kamalmarhubi/shell-workshop)
 
@@ -62,6 +66,8 @@
 
 원본: [README → Operating Systems](../README.md#operating-systems)
 
+**막히면 볼 것:** CS:APP 8장 · OSTEP 5장
+
 * [Writing a shell in C](https://danishprakash.github.io/2018/01/15/write-a-shell.html)
 
 > **원문 메모**
@@ -77,6 +83,8 @@
 ## 58 unix-shell-series
 
 원본: [README → Operating Systems](../README.md#operating-systems)
+
+**막히면 볼 것:** CS:APP 8.5절 Signals · `man 7 signal`
 
 * Writing a Unix Shell
   * [Part 1](https://indradhanush.github.io/blog/writing-a-unix-shell-part-1)
@@ -97,6 +105,8 @@
 
 원본: [README → Operating Systems](../README.md#operating-systems)
 
+**막히면 볼 것:** CS:APP 8장·10.9절 I/O Redirection · `man 2 pipe`, `man 2 dup2` · CS:APP Shell Lab
+
 * [Build Your Own Shell](https://github.com/tokenrove/build-your-own-shell)
 
 > **원문 메모**
@@ -115,6 +125,8 @@
 
 원본: [README → Operating Systems](../README.md#operating-systems)
 
+**막히면 볼 것:** 반효경 OS(KOCW) 메모리 관리·가상 메모리 편 · CS:APP 9장 · OSTEP 13·18~20장
+
 * [Hack the Virtual Memory](https://blog.holbertonschool.com/hack-virtual-memory-stack-registers-assembly-code/)
 
 > **원문 메모**
@@ -131,6 +143,8 @@
 ## 44 malloc-danluu
 
 원본: [README → Operating Systems](../README.md#operating-systems)
+
+**막히면 볼 것:** CS:APP 9.9절 Dynamic Memory Allocation · OSTEP 17장 Free-Space Management · CS:APP Malloc Lab
 
 * [Let's Write a Malloc](https://danluu.com/malloc-tutorial/)
 
@@ -149,6 +163,8 @@
 ## 54 malloc-arjun
 
 원본: [README → Operating Systems](../README.md#operating-systems)
+
+**막히면 볼 것:** CS:APP 9.9절 · OSTEP 14·17장
 
 * [Write a Simple Memory Allocator](https://arjunsreedharan.org/post/148675821737/write-a-simple-memory-allocator)
 

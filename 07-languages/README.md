@@ -31,6 +31,8 @@
 
 원본: [README → Programming Languages](../README.md#programming-languages)
 
+**막히면 볼 것:** K&R 5장(포인터와 문자열) · 『The Practice of Programming』 9장
+
 * [A Regular Expression Matcher](https://www.cs.princeton.edu/courses/archive/spr09/cos333/beautiful.html)
 
 ### Daily TODO
@@ -43,6 +45,8 @@
 ## 60 regex-nfa
 
 원본: [README → Programming Languages](../README.md#programming-languages)
+
+**막히면 볼 것:** 오토마타 기초(NFA/DFA) 정리 · Russ Cox 연재 2·3편
 
 * [A Regular Expression Matching Can Be Simple And Fast](https://swtch.com/~rsc/regexp/regexp1.html)
 
@@ -59,6 +63,8 @@
 ## 62 lisp
 
 원본: [README → Programming Languages](../README.md#programming-languages)
+
+**막히면 볼 것:** Crafting Interpreters 4~8장 · SICP 1장
 
 * [Build Your Own Lisp](http://www.buildyourownlisp.com/) `book`
 
@@ -85,6 +91,8 @@
 ## 67 scheme
 
 원본: [README → Programming Languages](../README.md#programming-languages)
+
+**막히면 볼 것:** SICP 4.1절 Metacircular Evaluator · Crafting Interpreters 8장
 
 * Scheme from Scratch
   * [Part 1 - Introduction](http://peter.michaux.ca/articles/scheme-from-scratch-introduction)
@@ -131,6 +139,8 @@
 
 원본: [README → Programming Languages](../README.md#programming-languages)
 
+**막히면 볼 것:** Crafting Interpreters 26장 Garbage Collection
+
 * [Baby's First Garbage Collector](http://journal.stuffwithstuff.com/2013/12/08/babys-first-garbage-collector/)
 
 ### Daily TODO
@@ -144,6 +154,8 @@
 ## 66 gc-conservative
 
 원본: [README → Programming Languages](../README.md#programming-languages)
+
+**막히면 볼 것:** Crafting Interpreters 26장 · CS:APP 9.10절 Garbage Collection
 
 * [Writing a Simple Garbage Collector in C](http://maplant.com/gc.html)
 
@@ -162,6 +174,8 @@
 ## 63 crafting-interpreters
 
 원본: [README → Programming Languages](../README.md#programming-languages)
+
+**막히면 볼 것:** 원문이 곧 교재 · 막히면 해당 장의 Challenges 대신 본문 재독
 
 * [Crafting Interpreters](http://www.craftinginterpreters.com/) `book` `in-progress`
 
@@ -212,6 +226,8 @@
 
 원본: [README → Programming Languages](../README.md#programming-languages)
 
+**막히면 볼 것:** Crafting Interpreters 17장(Pratt 파싱) · CS:APP 3장
+
 * Write a C Interpreter
   * [Part 0 - Preface](https://github.com/lotabout/write-a-C-interpreter/blob/master/tutorial/en/0-Preface.md)
   * [Part 1 - Skeleton](https://github.com/lotabout/write-a-C-interpreter/blob/master/tutorial/en/1-Skeleton.md)
@@ -240,6 +256,8 @@
 ## 64 c-x86-compiler
 
 원본: [README → Programming Languages](../README.md#programming-languages)
+
+**막히면 볼 것:** CS:APP 3장 · 『Writing a C Compiler』(Nora Sandler) · x86-64 System V ABI 호출 규약
 
 * [Let's Build a Compiler: A C & x86 version](https://github.com/lotabout/Let-s-build-a-compiler)
 

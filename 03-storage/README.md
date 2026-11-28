@@ -26,6 +26,8 @@
 
 원본: [README → Uncategorized](../README.md#uncategorized)
 
+**막히면 볼 것:** `man 3 termios` · CS:APP 10장 · VT100 escape code 표
+
 * [Build Your Own Text Editor](https://viewsourcecode.org/snaptoken/kilo/)
 
 > **원문 메모**
@@ -47,6 +49,8 @@
 ## 12 simple-db
 
 원본: [README → Databases](../README.md#databases)
+
+**막히면 볼 것:** CMU 15-445 B+Tree 강의(유튜브) · OSTEP 39~40장 · 『Database Internals』 2~4장
 
 * [Let's Build a Simple Database](https://cstack.github.io/db_tutorial/)
 
@@ -75,6 +79,8 @@
 
 원본: [README → Operating Systems](../README.md#operating-systems)
 
+**막히면 볼 것:** OSTEP 39~40장 File System Implementation · 반효경 OS(KOCW) 파일 시스템 편 · libfuse 예제(`hello.c`)
+
 * [Writing a FUSE Filesystem](https://www.cs.nmsu.edu/~pfeiffer/fuse-tutorial/)
 
 > **원문 메모**
@@ -92,6 +98,8 @@
 ## 68 blockchain
 
 원본: [README → Uncategorized](../README.md#uncategorized)
+
+**막히면 볼 것:** SHA-256 명세 요약 · K&R 6장(구조체 직렬화)
 
 * A dummy blockchain implementation in C
   * [Part 1](https://myram.xyz/c-blockchain-implementation-1/)

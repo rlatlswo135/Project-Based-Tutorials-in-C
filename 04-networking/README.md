@@ -27,6 +27,8 @@
 
 원본: [README → Computer Networking](../README.md#computer-networking)
 
+**막히면 볼 것:** 『열혈 TCP/IP 소켓 프로그래밍』 1~10장 · CS:APP 11장 Network Programming
+
 * [Beej's Guide to Network Programming](http://beej.us/guide/bgnet/html/multi/index.html) `book`
 
 > **원문 메모**
@@ -48,6 +50,8 @@
 
 원본: [README → Computer Networking](../README.md#computer-networking)
 
+**막히면 볼 것:** RFC 5905 패킷 형식 절 · Beej's Guide UDP 절 · `man 3 htonl`
+
 * [Let's make a NTP Client in C](https://lettier.github.io/posts/2016-04-26-lets-make-a-ntp-client-in-c.html)
 
 > **원문 메모**
@@ -61,6 +65,8 @@
 ## 08 concurrent-servers
 
 원본: [README → Computer Networking](../README.md#computer-networking)
+
+**막히면 볼 것:** CS:APP 12장 Concurrent Programming · OSTEP 26~27·33장 · 『열혈 TCP/IP』 멀티프로세스·멀티플렉싱·멀티스레드 장 · CS:APP Proxy Lab
 
 * [Concurrent Servers](https://eli.thegreenplace.net/2017/concurrent-servers-part-1-introduction/)
 
@@ -84,6 +90,8 @@
 ## 11 mqtt
 
 원본: [README → Computer Networking](../README.md#computer-networking)
+
+**막히면 볼 것:** MQTT 3.1.1 명세 · CS:APP 12장 · `man 7 epoll`(Linux)
 
 * Write an MQTT broker from scratch
   * [Part 1 - The protocol](https://codepr.github.io/posts/sol-mqtt-broker)
@@ -112,6 +120,8 @@
 ## 09 tcp-ip-stack
 
 원본: [README → Computer Networking](../README.md#computer-networking)
+
+**막히면 볼 것:** 『TCP/IP Illustrated Vol.1』 · RFC 791(IP), 792(ICMP), 793(TCP) · Linux `tuntap` 문서
 
 * Let's code a TCP/IP stack
   * [Part 1: Ethernet & ARP](http://www.saminiir.com/lets-code-tcp-ip-stack-1-ethernet-arp/)

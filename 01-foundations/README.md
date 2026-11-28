@@ -28,6 +28,8 @@
 
 원본: [README → Operating Systems](../README.md#operating-systems)
 
+**막히면 볼 것:** K&R 7장(입출력)·8장(유닉스 인터페이스) · CS:APP 10장 System-Level I/O · `man 3 fread`, `man 3 perror`
+
 * [Rewrite cat](https://learnto.computer/screencasts/bsd-cat) `video`
 
 > **원문 메모**
@@ -49,6 +51,8 @@
 ## 50 mkdir
 
 원본: [README → Operating Systems](../README.md#operating-systems)
+
+**막히면 볼 것:** `man 2 mkdir`, `man 3 errno` · K&R 5장(문자열과 포인터) · CS:APP 10장
 
 * Rewrite mkdir `video`
   * [mkdir](https://learnto.computer/screencasts/bsd-mkdir)
@@ -74,6 +78,8 @@
 
 원본: [README → Uncategorized](../README.md#uncategorized)
 
+**막히면 볼 것:** CS50(부스트코스) 메모리·자료구조 강의 · K&R 5~6장 · OSTEP 14장 Memory API · `-fsanitize=address` 사용법
+
 * [Write a hash table in C](https://github.com/jamesroutley/write-a-hash-table)
 
 > **원문 메모**
@@ -91,6 +97,8 @@
 
 원본: [README → Game Development](../README.md#game-development)
 
+**막히면 볼 것:** K&R 1장·5장(문자 배열) · CS50(부스트코스) 배열 강의
+
 * [Hangman](https://www.youtube.com/playlist?list=PLZ1QII7yudbd2ZHYSEWrSddsvD5PW_r5O) `video`
 
 > **원문 메모**
@@ -105,6 +113,8 @@
 ## 31 tic-tac-toe-cli
 
 원본: [README → Game Development](../README.md#game-development)
+
+**막히면 볼 것:** K&R 5.7절(2차원 배열) · Game Programming Patterns의 Game Loop 장
 
 * [Simple Tic Tac Toe in C](https://www.youtube.com/playlist?list=PLZ1QII7yudbc7_ZgXA-gIXmME41Rs2GP5) `video`
 
@@ -121,6 +131,8 @@
 ## 16 sudoku
 
 원본: [README → Game Development](../README.md#game-development)
+
+**막히면 볼 것:** CS50(부스트코스) 알고리즘 강의(재귀) · 백트래킹 개념 정리 한 편
 
 * [Coding A Sudoku Solver in C](https://www.youtube.com/playlist?list=PLkTXsX7igf8edTYU92nU-f5Ntzuf-RKvW) `video`
 
@@ -139,6 +151,8 @@
 ## 24 text-adventure
 
 원본: [README → Game Development](../README.md#game-development)
+
+**막히면 볼 것:** K&R 6장(구조체) · 21장 이후: Beej's Guide to Network Programming, 『열혈 TCP/IP 소켓 프로그래밍』
 
 * [How to Program a Text Adventure in C](https://helderman.github.io/htpataic/htpataic01.html) `in-progress`
 

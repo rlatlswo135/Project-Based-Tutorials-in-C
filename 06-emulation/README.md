@@ -31,6 +31,8 @@
 
 원본: [README → Computer Architecture](../README.md#computer-architecture)
 
+**막히면 볼 것:** CS:APP 3장(기계어)·4장(프로세서 구조) · Crafting Interpreters 14~15장(바이트코드 VM)
+
 * [Implementing a Virtual Machine in C](https://felixangell.com/blog/virtual-machine-in-c)
 
 > **원문 메모**
@@ -49,6 +51,8 @@
 
 원본: [README → Computer Architecture](../README.md#computer-architecture)
 
+**막히면 볼 것:** LC-3 ISA 명세(원문 부록) · CS:APP 4장
+
 * [Write your Own Virtual Machine](https://justinmeiners.github.io/lc3-vm/)
 
 > **원문 메모**
@@ -64,6 +68,8 @@
 ## 04 chip8
 
 원본: [README → Computer Architecture](../README.md#computer-architecture)
+
+**막히면 볼 것:** Cowgod's Chip-8 Technical Reference · Tobias V. Langhoff의 CHIP-8 가이드
 
 * Writing a Chip 8 Emulator `in-progress`
   * [Part 1](http://craigthomas.ca/blog/2014/06/21/writing-a-chip-8-emulator-part-1/)
@@ -91,6 +97,8 @@
 
 원본: [README → Computer Architecture](../README.md#computer-architecture)
 
+**막히면 볼 것:** Intel 8080 데이터북 · CS:APP 3~4장
+
 * [Emulator 101](http://emulator101.com/)
 
 > **원문 메모**
@@ -113,6 +121,8 @@
 
 원본: [README → Computer Architecture](../README.md#computer-architecture)
 
+**막히면 볼 것:** Pan Docs · Game Boy CPU 명령표(gbdev.io)
+
 * [Writing a Game Boy emulator](https://cturt.github.io/cinoop.html)
 
 > **원문 메모**
@@ -132,6 +142,8 @@
 ## 01 bitwise
 
 원본: [README → Computer Architecture](../README.md#computer-architecture)
+
+**막히면 볼 것:** CS:APP 전반 · Crafting Interpreters
 
 * [Bitwise](https://github.com/pervognsen/bitwise) `video` `in-progress`
 
@@ -153,6 +165,8 @@
 ## 23 nes-game
 
 원본: [README → Game Development](../README.md#game-development)
+
+**막히면 볼 것:** NESdev Wiki · cc65 문서
 
 * [How to Program an NES game in C](https://nesdoug.com/)
 
@@ -182,6 +196,8 @@
 
 원본: [README → Game Development](../README.md#game-development)
 
+**막히면 볼 것:** Pan Docs · GBDK 문서
+
 * [Learn How To Develop Your Own GameBoy Games](https://www.youtube.com/playlist?list=PLeEj4c2zF7PaFv5MPYhNAkBGrkx4iPGJo) `video` `in-progress`
 
 > **원문 메모**
@@ -209,6 +225,8 @@
 ## 35 gba-game
 
 원본: [README → Game Development](../README.md#game-development)
+
+**막히면 볼 것:** Tonc(GBA 프로그래밍 가이드) · GBATEK
 
 * [Writing a Game Boy Advance Game](https://www.reinterpretcast.com/writing-a-game-boy-advance-game)
 

@@ -35,6 +35,8 @@
 
 원본: [README → Operating Systems](../README.md#operating-systems)
 
+**막히면 볼 것:** OSDev Wiki(Bare Bones) · 반효경 OS(KOCW) 개요 편
+
 * [Operating systems development for Dummies](https://medium.com/@lduck11007/operating-systems-development-for-dummies-3d4d786e8ac)
 
 > **원문 메모**
@@ -51,6 +53,8 @@
 ## 48 os-from-zero-to-one
 
 원본: [README → Operating Systems](../README.md#operating-systems)
+
+**막히면 볼 것:** OSDev Wiki · Intel SDM Vol.3 해당 절
 
 * [Operating Systems: From 0 to 1](https://tuhdo.github.io/os01/) `book`
 
@@ -79,6 +83,8 @@
 
 원본: [README → Operating Systems](../README.md#operating-systems)
 
+**막히면 볼 것:** OSDev Wiki(GDT·IDT·Paging) · OSTEP 18~20장
+
 * [The little book about OS development](https://littleosbook.github.io/) `book`
 
 > **원문 메모**
@@ -105,6 +111,8 @@
 
 원본: [README → Operating Systems](../README.md#operating-systems)
 
+**막히면 볼 것:** OSDev Wiki(Bare Bones·PS/2 Keyboard·Interrupts)
+
 * Let’s write a Kernel
   * [Part 1 - Kernel 101](https://arjunsreedharan.org/post/82710718100/kernel-101-lets-write-a-kernel)
   * [Part 2 - Kernel 201](https://arjunsreedharan.org/post/99370248137/kernel-201-lets-write-a-kernel-with-keyboard)
@@ -123,6 +131,8 @@
 ## 40 os-from-scratch
 
 원본: [README → Operating Systems](../README.md#operating-systems)
+
+**막히면 볼 것:** OSDev Wiki · CS:APP 3장 · Intel SDM Vol.3(보호 모드)
 
 * [How to Create an OS from Scratch](https://github.com/cfenollosa/os-tutorial) `in-progress`
 
@@ -149,6 +159,8 @@
 
 원본: [README → Operating Systems](../README.md#operating-systems)
 
+**막히면 볼 것:** OSTEP 6장 Limited Direct Execution · CS:APP 8.1절 · Linux 커널 `Documentation/process/adding-syscalls.rst`
+
 * [Write a System Call](https://brennan.io/2016/11/14/kernel-dev-ep3/)
 
 > **원문 메모**
@@ -165,6 +177,8 @@
 ## 36 mini-arm-os
 
 원본: [README → Operating Systems](../README.md#operating-systems)
+
+**막히면 볼 것:** ARM Cortex-M 아키텍처 레퍼런스(예외·컨텍스트 스위치) · OSTEP 6~7장
 
 * [Build a minimal multi-tasking OS kernel for ARM from scratch](https://github.com/jserv/mini-arm-os)
 
@@ -186,6 +200,8 @@
 
 원본: [README → Operating Systems](../README.md#operating-systems)
 
+**막히면 볼 것:** OSDev Wiki Raspberry Pi Bare Bones · BCM2835 ARM Peripherals
+
 * [Building an Operating System for the Raspberry Pi](https://jsandler18.github.io/)
 
 > **원문 메모**
@@ -206,6 +222,8 @@
 ## 42 raspberry-pi-os-matyukevich
 
 원본: [README → Operating Systems](../README.md#operating-systems)
+
+**막히면 볼 것:** ARMv8-A 레퍼런스(예외 레벨·MMU) · OSTEP 18~20장 · MIT 6.1810(xv6) 강의
 
 * [Learning operating system development using Linux kernel and Raspberry Pi](https://github.com/s-matyukevich/raspberry-pi-os) `in-progress`
 
@@ -233,6 +251,8 @@
 
 원본: [README → Operating Systems](../README.md#operating-systems)
 
+**막히면 볼 것:** OSDev Wiki · OSTEP 전반 · 반효경 OS(KOCW) 전반
+
 * [Roll your own toy UNIX-clone OS](http://www.jamesmolloy.co.uk/tutorial_html/)
 
 > **원문 메모**
@@ -254,6 +274,8 @@
 
 원본: [README → Operating Systems](../README.md#operating-systems)
 
+**막히면 볼 것:** `man 7 namespaces`, `man 7 cgroups`, `man 2 clone` · 『리눅스 시스템 프로그래밍』
+
 * [Linux Containers in 500 Lines of Code](https://blog.lizzie.io/linux-containers-in-500-loc.html)
 
 > **원문 메모**
@@ -273,6 +295,8 @@
 ## 41 kvm
 
 원본: [README → Operating Systems](../README.md#operating-systems)
+
+**막히면 볼 것:** Linux 커널 `Documentation/virt/kvm/api.rst` · OSTEP 부록 Virtual Machine Monitors
 
 * [Learning KVM - implement your own kernel](https://david942j.blogspot.com/2018/10/note-learning-kvm-implement-your-own.html)
 
