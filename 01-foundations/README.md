@@ -20,7 +20,7 @@
 
 ## 환경
 
-현재 Mac(Apple Silicon)에서 2026-11-20에 확인한 상태다.
+현재 Mac(Apple Silicon)에서 2026-11-29에 확인한 상태다.
 
 - C 컴파일러(Apple clang 21)와 LLDB는 설치돼 있다. 추가 설치 없이 시작할 수 있다.
 
